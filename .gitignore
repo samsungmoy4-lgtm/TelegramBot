@@ -1,4 +1,16 @@
-.env
+# Python
 __pycache__/
-*.pyc
-.vscode/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
